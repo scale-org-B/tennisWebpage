@@ -1,0 +1,14 @@
+# Maven
+target/
+
+#IntelliJ
+.idea/
+
+# Windows
+Thumbs.db
+
+#
+mvnw*
+
+#
+.mvn/wrapper/
